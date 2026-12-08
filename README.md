@@ -1,7 +1,8 @@
 # Clase 1
 
 ### Problema 2: Punteros
-Acá explico con mis palabras qué hace este ejercicio...
+- mostrar el valor de v antes y despues de ser modificado por el puntero
+- agrgar una variable w=12, realizar cmabios de valores entre v y w utilizando el puntero
 
 ```cpp
 #include <iostream>
